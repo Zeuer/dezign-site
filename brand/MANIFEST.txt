@@ -1,0 +1,14 @@
+# sha256 (first 16) of generated brand files
+a82e0cc79fbe1f54  dezign-wordmark.svg
+c98385cfe352d8e1  dezign-primary.svg
+7fd5f228ea32b181  dezign-white.svg
+c6214c3f0800214b  dezign-black.svg
+27fb7ccbebd26433  dezign-electric.svg
+c13b89266c2060e6  dezign-stacked.svg
+5310391b1b98ee5e  dezign-symbol.svg
+4ae4385cebf4b1cd  favicon.svg
+ee476effea02fe6f  social-icon.svg
+beb85b4393a23f18  loader-mark.svg
+5447424b414ce743  dezign-animated.svg
+4528bf3461c58d7c  zeuer-original.svg
+202938aa0966812c  zeuer-symbol-original.svg
