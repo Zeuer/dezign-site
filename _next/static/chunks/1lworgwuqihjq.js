@@ -1,1 +1,0 @@
-(globalThis.TURBOPACK||(globalThis.TURBOPACK=[])).push(["object"==typeof document?document.currentScript:void 0,18883,t=>{"use strict";let e=t.i(47167).default.env.NEXT_PUBLIC_ANALYTICS_PROVIDER||"";t.s(["f",0,function(t,i={}){if(window.dispatchEvent(new CustomEvent("dz:track",{detail:{name:t,props:i}})),!e)return;let l=window;"plausible"===e&&l.plausible?.(t,{props:i})}])}]);
